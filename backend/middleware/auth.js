@@ -10,6 +10,13 @@ const config = {
   secret: process.env.SECRET,
   baseURL: process.env.BASE_URL,
   clientID: process.env.CLIENT_ID,
+<<<<<<< Updated upstream
+  issuerBaseURL: process.env.ISSUER_BASE_URL,
+  errorOnRequiredAuth: true,
+=======
   issuerBaseURL: process.env.ISSUER,
+  errorOnRequiredAuth: false,
+>>>>>>> Stashed changes
 };
 export const authMiddleware = auth(config);
+
